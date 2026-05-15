@@ -183,6 +183,6 @@
     "tailwindcss": "catalog:ui",
     "tsx": "4.19.0",
     "typescript": "catalog:",
-    "vitest": "2.0.5"
+    "vitest": "4.1.6"
   }
 }
